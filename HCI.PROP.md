@@ -25,6 +25,9 @@ Based on an initial heuristic evaluation of the Zara Malaysia website, several c
 3.  **Friction in Product Selection**: Size options are hidden until a user clicks the "ADD" button. This prevents users from quickly seeing if their size is in stock without initiating a purchase action.
 4.  **Low Visual Contrast**: The minimalist design uses light grey text on white backgrounds in several areas, which fails Web Content Accessibility Guidelines (WCAG) for readability.
 5.  **Unclear Terminology & CTAs**: The use of "Process Order" instead of "Checkout" or "Review Bag" can be intimidating or confusing for new users.
+6.  **Absence of Checkout Progress Indicators**: The checkout flow lacks a visual tracker (e.g., Delivery > Payment > Summary), causing "process uncertainty" and increasing cart abandonment risk.
+7.  **Poor "No Results" Search Handling**: Searching for non-existent items provides no clear "No results found" feedback, immediately displaying recommendations which confuses the user's mental model.
+8.  **Non-Standard Mobile Responsiveness**: The mobile site appears as a scaled-down desktop view, violating touch target size standards (min 44x44px) and compromising accessibility for mobile users.
 
 ## 4. Proposed Solution
 The proposed redesign will focus on the following core enhancements:
@@ -33,6 +36,9 @@ The proposed redesign will focus on the following core enhancements:
 *   **Contextual Feedback & Size Selection**: Size options will be displayed directly on the product page (or as a hover state on listing pages) to provide immediate stock information.
 *   **Accessibility Overhaul**: A revised color palette with higher contrast ratios and larger hit areas for mobile navigation.
 *   **Interactive Prototyping**: We will develop a high-fidelity prototype (using Figma) to demonstrate a "Fluid Search" experience and a "One-Page Checkout" flow.
+*   **Checkout Progress Tracker**: Implementing a step-by-step breadcrumb bar to show system status during the purchase journey.
+*   **Helpful Empty States**: Adding clear "No results found" messaging with actionable tips for better search results.
+*   **Adaptive Mobile-First Design**: Developing a truly responsive layout with appropriately sized touch targets and optimized typography.
 
 ## 5. First Plan of Workload Distribution
 Per the assignment requirements for a team of four, the workload is distributed to ensure coverage of all "Second Stage" usability engineering activities:
