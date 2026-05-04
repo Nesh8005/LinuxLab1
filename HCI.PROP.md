@@ -19,26 +19,27 @@ The primary goals of this project are:
 *   **To Streamline the Conversion Funnel**: Minimize friction in the "Add to Bag" and checkout processes.
 
 ## 3. Problem Statement
-Based on an initial heuristic evaluation of the Zara Malaysia website, several critical HCI issues were identified:
-1.  **Hidden Navigation (Menu Accessibility)**: The website relies almost entirely on a hamburger menu even on desktop resolutions. This obscures major categories (Women, Men, Kids) and increases the number of clicks required to browse.
-2.  **Non-Standard Search Interaction**: There is no persistent search bar. Users must click a search icon, which then opens an overlay that feels visually disconnected from the main site context.
-3.  **Friction in Product Selection**: Size options are hidden until a user clicks the "ADD" button. This prevents users from quickly seeing if their size is in stock without initiating a purchase action.
-4.  **Low Visual Contrast**: The minimalist design uses light grey text on white backgrounds in several areas, which fails Web Content Accessibility Guidelines (WCAG) for readability.
-5.  **Unclear Terminology & CTAs**: The use of "Process Order" instead of "Checkout" or "Review Bag" can be intimidating or confusing for new users.
-6.  **Absence of Checkout Progress Indicators**: The checkout flow lacks a visual tracker (e.g., Delivery > Payment > Summary), causing "process uncertainty" and increasing cart abandonment risk.
-7.  **Poor "No Results" Search Handling**: Searching for non-existent items provides no clear "No results found" feedback, immediately displaying recommendations which confuses the user's mental model.
-8.  **Non-Standard Mobile Responsiveness**: The mobile site appears as a scaled-down desktop view, violating touch target size standards (min 44x44px) and compromising accessibility for mobile users.
+Based on an initial heuristic evaluation of the Zara Malaysia website, several critical HCI issues were identified, justified by established design principles and usability research:
+
+1.  **Hidden Navigation (Menu Accessibility)**: The website relies almost entirely on a hamburger menu even on desktop resolutions. This obscures major categories and reduces **content discoverability** by significantly increasing the **interaction cost** (NN/g, 2016).
+2.  **Non-Standard Search Interaction**: There is no persistent search bar. This violates the principle of **Consistency and Standards** (Nielsen’s Heuristic #4), as users expect a visible search input in the header of e-commerce sites.
+3.  **Friction in Product Selection**: Size options are hidden until a user clicks the "ADD" button. This creates a "dead-end" for users whose sizes are out of stock, violating the goal of minimizing **Cognitive Load** and providing **Immediate Feedback** (Sweller, 1988).
+4.  **Low Visual Contrast**: The minimalist design uses light grey text on white backgrounds, failing the **WCAG 2.1 Level AA** standards which require a contrast ratio of at least 4.5:1 for readability.
+5.  **Unclear Terminology & CTAs**: The use of "Process Order" instead of standard terms like "Checkout" violates the **Match between system and the real world** (Nielsen’s Heuristic #2).
+6.  **Absence of Checkout Progress Indicators**: The flow lacks a visual tracker. This violates **Visibility of System Status** (Nielsen’s Heuristic #1) and increases user anxiety, a primary driver for cart abandonment (Baymard Institute, 2023).
+7.  **Poor "No Results" Search Handling**: Failing to provide a clear "No results found" message violates **Error Recovery** (Nielsen’s Heuristic #9), leaving users confused about the system state.
+8.  **Non-Standard Mobile Responsiveness**: The mobile site violates **Touch Target Size** standards. Apple’s Human Interface Guidelines (HIG) and W3C recommend a minimum of **44x44 points** to prevent "fat-finger" errors and improve accessibility.
 
 ## 4. Proposed Solution
 The proposed redesign will focus on the following core enhancements:
-*   **Persistent Top-Level Navigation**: We will introduce a clean, horizontal navigation bar for desktop users to allow one-click access to major categories.
-*   **Standardized Search Bar**: A visible, persistent search field will be integrated into the header to facilitate rapid product discovery.
-*   **Contextual Feedback & Size Selection**: Size options will be displayed directly on the product page (or as a hover state on listing pages) to provide immediate stock information.
-*   **Accessibility Overhaul**: A revised color palette with higher contrast ratios and larger hit areas for mobile navigation.
-*   **Interactive Prototyping**: We will develop a high-fidelity prototype (using Figma) to demonstrate a "Fluid Search" experience and a "One-Page Checkout" flow.
-*   **Checkout Progress Tracker**: Implementing a step-by-step breadcrumb bar to show system status during the purchase journey.
-*   **Helpful Empty States**: Adding clear "No results found" messaging with actionable tips for better search results.
-*   **Adaptive Mobile-First Design**: Developing a truly responsive layout with appropriately sized touch targets and optimized typography.
+*   **Persistent Top-Level Navigation**: Based on NN/g research, we will introduce visible horizontal navigation to improve discoverability.
+*   **Standardized Search Bar**: Implementing a persistent search field to align with user expectations and standards.
+*   **Contextual Feedback & Size Selection**: Showing size options immediately to reduce interaction cost.
+*   **Accessibility Optimization**: Adjusting the color palette to meet WCAG 2.1 contrast standards.
+*   **Checkout Progress Tracker**: Implementing a step-by-step breadcrumb bar to satisfy the "Visibility of System Status" heuristic.
+*   **Helpful Empty States**: Adding clear error messaging and recovery paths for failed searches.
+*   **Adaptive Mobile-First Design**: Developing a responsive layout with 44x44px minimum touch targets as per Apple HIG.
+*   **Interactive Prototyping**: We will develop a high-fidelity prototype (using Figma) to demonstrate these features.
 
 ## 5. First Plan of Workload Distribution
 Per the assignment requirements for a team of four, the workload is distributed to ensure coverage of all "Second Stage" usability engineering activities:
@@ -50,6 +51,10 @@ Per the assignment requirements for a team of four, the workload is distributed 
 | **[Name 3]** | **Interaction Analyst** | Data Gathering (Interviews/Surveys), Task Analysis (Stage 1), Heuristic Evaluation (Stage 4). |
 | **[Name 4]** | **Usability Engineer** | Competitive Analysis (Stage 2), Identifying Usability Goals, Formative Evaluation/Usability Testing (Stage 4). |
 
----
-
-**Note to Tutor:** This proposal is submitted for review and approval to proceed to the Second Stage of the project.
+## 6. References
+*   Apple Inc. (2023). *Human Interface Guidelines: Buttons and Controls*. 
+*   Baymard Institute. (2023). *Checkout Optimization: 48 Design Guidelines for a Better User Experience*.
+*   Nielsen, J. (1994). *10 Usability Heuristics for User Interface Design*. Nielsen Norman Group.
+*   Nielsen Norman Group. (2016). *Hamburger Menus and Hidden Navigation Hurt UX Metrics*.
+*   Sweller, J. (1988). *Cognitive Load During Problem Solving: Effects on Learning*. Cognitive Science.
+*   W3C. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*.
